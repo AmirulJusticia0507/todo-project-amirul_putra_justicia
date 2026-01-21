@@ -37,7 +37,7 @@ form input[type="text"], form input[type="date"] {
     font-size: 14px;
 }
 
-form button {
+form button.add-btn {
     padding: 10px 15px;
     border: none;
     background-color: #4CAF50;
@@ -47,7 +47,7 @@ form button {
     font-weight: bold;
 }
 
-form button:hover {
+form button.add-btn:hover {
     background-color: #45a049;
 }
 
@@ -61,7 +61,18 @@ form button:hover {
 .filter select {
     padding: 5px 10px;
     border-radius: 5px;
-    border: 1px solid #ddd;
+    border: 1px solid #ddd; 
+    background-color: #fff;  
+    color: #333;             
+    font-size: 14px;
+    appearance: none;        
+    cursor: pointer;
+}
+
+.filter select:focus {
+    outline: none;
+    border-color: #4CAF50; 
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
 }
 
 ul {
@@ -91,14 +102,43 @@ li span.date {
 }
 
 li button {
-    background: #ff4d4f;
     border: none;
     padding: 5px 8px;
     color: white;
     border-radius: 5px;
     cursor: pointer;
+    margin-left: 5px;
+    font-size: 12px;
 }
 
-li button:hover {
-    background: #ff7875;
+li button.edit-btn {
+    background-color: #2196F3;
+}
+
+li button.edit-btn:hover {
+    background-color: #1976D2;
+}
+
+li button.delete-btn {
+    background-color: #ff4d4f;
+}
+
+li button.delete-btn:hover {
+    background-color: #ff7875;
+}
+
+li button.save-btn {
+    background-color: #4CAF50;
+}
+
+li button.save-btn:hover {
+    background-color: #45a049;
+}
+
+li button.cancel-btn {
+    background-color: #888;
+}
+
+li button.cancel-btn:hover {
+    background-color: #555;
 }
